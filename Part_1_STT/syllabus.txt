@@ -1,0 +1,12 @@
+Introduction to Speech processing: Digitization and Recording of speech signal, Review of
+Digital Signal Processing Concepts, Human Speech production, Acoustic Phonetics and
+Articulatory Phonetics, Different categories speech sounds and Location of sounds in the
+acoustic waveform and spectrograms. (14 Lectures)
+Speech recognition: Analysis and Synthesis of Pole-Zero Speech Models, Short-Time
+Fourier Transform, Analysis: FT view and Filtering view, Synthesis: Filter bank summation
+(FBS) Method and OLA Method, Features Extraction, Extraction of Fundamental frequency,
+Speech Enhancement, Clustering and Gaussian Mixture models, Speaker Recognition.(14
+Lectures)
+Speech based applications: HMM and Neural models for speech recognition, Speech
+generation, Question answering, Dialogue systems, Other Speech based Applications.(14
+Lectures)

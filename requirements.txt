@@ -1,0 +1,24 @@
+# --- Core Deep Learning & Audio ---
+torch
+torchaudio
+transformers
+librosa
+soundfile
+numpy
+scipy
+scikit-learn
+
+# --- Part I: Noise Reduction (Optional/Completed) ---
+deepfilternet
+
+# --- Part II: Phonetics & Translation ---
+epitran
+eng-to-ipa
+
+# --- Part III: Voice Cloning & TTS ---
+speechbrain
+huggingface-hub
+pyworld
+
+# --- Part IV: LFCC & Anti-Spoofing ---
+spafe

@@ -1,0 +1,14 @@
+# syllabus_terms.py
+# You can generate this dynamically from your syllabus text, 
+# but here is the manual list for the concept:
+TECHNICAL_TERMS = [
+    "stochastic", 
+    "cepstrum", 
+    "spectrogram", 
+    "Hidden Markov", 
+    "HMM", 
+    "Viterbi", 
+    "Dynamic Time Warping", 
+    "DTW",
+    "F0"
+]
