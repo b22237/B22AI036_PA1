@@ -5,8 +5,8 @@
 * **Preprocessing:** Deployed DeepFilterNet3 AI for rigorous classroom noise and reverberation suppression (Task 1.3).
 * **Part II (Translation):** Custom Regex-routed G2P phonetic mapping (Devanagari to IPA / Latin to IPA).
 * **Part III (TTS):** Zero-shot LRL Voice Cloning using Meta MMS VITS, SpeechBrain ECAPA-TDNN x-vectors, and PyWorld vocoder Prosody Warping (DTW) at `22.05kHz`.
-* **Part IV (Security):** * **Anti-Spoofing (LFCC/SVM):** Achieved an Equal Error Rate (EER) of **0.00%**.
-  * **Adversarial Robustness:** Successfully executed an Iterative PGD (Projected Gradient Descent) attack, flipping Wav2Vec2 LID predictions while maintaining an inaudible Signal-to-Noise Ratio (SNR) of **42.97 dB** ($\epsilon$ = 0.001).
+* **Part IV (Security):** * **Anti-Spoofing (LFCC/SVM):** Achieved an Equal Error Rate (EER) of **0.92%**.
+  * **Adversarial Robustness:** Successfully executed an Iterative PGD (Projected Gradient Descent) attack, flipping Wav2Vec2 LID predictions while maintaining an inaudible Signal-to-Noise Ratio (SNR) of **50.92 dB** ($\epsilon$ = 0.002).
 
 ---
 
@@ -31,7 +31,7 @@
 ├── Part_2_Translation/
 │   ├── hinglish_to_ipa.py       # Custom G2P code-switching router
 │   ├── semantic_translator.py   # JSON-based LRL corpus lookup
-│   └── technical_corpus.json    # LRL Semantic Translation Dictionary
+│   └── lrl_corpus_500.json    # LRL Semantic Translation Dictionary
 │
 ├── Part_3_TTS/
 │   ├── extract_embedding.py     # SpeechBrain x-vector extraction
